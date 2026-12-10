@@ -1,9 +1,4 @@
 {
-  "Dark Bonito": [
-    "Dark Bonito",
-    "318 RP",
-    "179 points - Login to buy"
-  ],
   "Exar Koren": [
     "Exar Koren",
     "210 MS",
@@ -14,33 +9,13 @@
     "211 Sorc",
     "40 points - Login to buy"
   ],
-  "Geneusz": [
-    "Geneusz",
-    "208 Knight",
+  "Gibonek": [
+    "Gibonek",
+    "236 EK",
     "37 points - Login to buy"
   ],
-  "Tufcio": [
-    "Tufcio",
-    "209 Knight",
-    "37 points - Login to buy"
-  ],
-  "Wowis": [
-    "Wowis",
-    "209 Paladin",
-    "37 points - Login to buy"
-  ],
-  "Dev Onica": [
-    "Dev Onica",
-    "208 Druid",
-    "37 points - Login to buy"
-  ],
-  "Xavis": [
-    "Xavis",
-    "207 EK",
-    "37 points - Login to buy"
-  ],
-  "Sir Elite Knight": [
-    "Sir Elite Knight",
+  "Sir Master Sorcerer": [
+    "Sir Master Sorcerer",
     "208 Sorc",
     "37 points - Login to buy"
   ],
@@ -49,14 +24,34 @@
     "208 Druid",
     "37 points - Login to buy"
   ],
-  "Sir Master Sorcerer": [
-    "Sir Master Sorcerer",
+  "Sir Elite Knight": [
+    "Sir Elite Knight",
     "208 Sorc",
     "37 points - Login to buy"
   ],
-  "Gibonek": [
-    "Gibonek",
-    "236 EK",
+  "Xavis": [
+    "Xavis",
+    "207 EK",
+    "37 points - Login to buy"
+  ],
+  "Tufcio": [
+    "Tufcio",
+    "209 Knight",
+    "37 points - Login to buy"
+  ],
+  "Geneusz": [
+    "Geneusz",
+    "208 Knight",
+    "37 points - Login to buy"
+  ],
+  "Dev Onica": [
+    "Dev Onica",
+    "208 Druid",
+    "37 points - Login to buy"
+  ],
+  "Wowis": [
+    "Wowis",
+    "209 Paladin",
     "37 points - Login to buy"
   ],
   "Rakowy": [
@@ -74,8 +69,8 @@
     "207 Druid",
     "32 points - Login to buy"
   ],
-  "Suarezon": [
-    "Suarezon",
+  "Lumaika": [
+    "Lumaika",
     "203 Knight",
     "30 points - Login to buy"
   ],
@@ -179,8 +174,8 @@
     "203 Knight",
     "30 points - Login to buy"
   ],
-  "Lumaika": [
-    "Lumaika",
+  "Suarezon": [
+    "Suarezon",
     "203 Knight",
     "30 points - Login to buy"
   ],
