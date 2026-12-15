@@ -9,23 +9,28 @@
     "211 Sorc",
     "40 points - Login to buy"
   ],
-  "Gibonek": [
-    "Gibonek",
-    "236 EK",
+  "Wowis": [
+    "Wowis",
+    "209 Paladin",
+    "37 points - Login to buy"
+  ],
+  "Dev Onica": [
+    "Dev Onica",
+    "208 Druid",
+    "37 points - Login to buy"
+  ],
+  "Geneusz": [
+    "Geneusz",
+    "208 Knight",
+    "37 points - Login to buy"
+  ],
+  "Tufcio": [
+    "Tufcio",
+    "209 Knight",
     "37 points - Login to buy"
   ],
   "Sir Master Sorcerer": [
     "Sir Master Sorcerer",
-    "208 Sorc",
-    "37 points - Login to buy"
-  ],
-  "Sir Elder Druid": [
-    "Sir Elder Druid",
-    "208 Druid",
-    "37 points - Login to buy"
-  ],
-  "Sir Elite Knight": [
-    "Sir Elite Knight",
     "208 Sorc",
     "37 points - Login to buy"
   ],
@@ -34,24 +39,14 @@
     "207 EK",
     "37 points - Login to buy"
   ],
-  "Tufcio": [
-    "Tufcio",
-    "209 Knight",
+  "Sir Elite Knight": [
+    "Sir Elite Knight",
+    "208 Sorc",
     "37 points - Login to buy"
   ],
-  "Geneusz": [
-    "Geneusz",
-    "208 Knight",
-    "37 points - Login to buy"
-  ],
-  "Dev Onica": [
-    "Dev Onica",
+  "Sir Elder Druid": [
+    "Sir Elder Druid",
     "208 Druid",
-    "37 points - Login to buy"
-  ],
-  "Wowis": [
-    "Wowis",
-    "209 Paladin",
     "37 points - Login to buy"
   ],
   "Rakowy": [
@@ -68,11 +63,6 @@
     "Lecz Sie Sam",
     "207 Druid",
     "32 points - Login to buy"
-  ],
-  "Lumaika": [
-    "Lumaika",
-    "203 Knight",
-    "30 points - Login to buy"
   ],
   "Testar": [
     "Testar",
@@ -176,6 +166,11 @@
   ],
   "Suarezon": [
     "Suarezon",
+    "203 Knight",
+    "30 points - Login to buy"
+  ],
+  "Lumaika": [
+    "Lumaika",
     "203 Knight",
     "30 points - Login to buy"
   ],
